@@ -1,55 +1,46 @@
-# CHAND — Futuristic Holographic Portfolio
+# CHAND'S AI AGENT UNIVERSE
 
-![CHAND portfolio cover](https://chand.is-a.dev/og-cover.jpg)
+> **Note: Ye meri AI discovery website hai, apni cyan AI-core pehchan ke saath.** Is mein asal AI agents, un ke official links, Free AI Lab, Problem Solver aur ChatGPT Prompt Studio hain. Koi fake price ya fake claim nahi hai.
 
-> **Note: Ye meri asal portfolio website hai.** Is mein mere asal projects, asal experience aur asal contact details hain. Jo projects concept hain, un par saaf CONCEPT label laga hai.
+A cyan holographic AI discovery platform by **CHAND**, Web Developer & Web Designer from **Rahim Yar Khan, Punjab, Pakistan**. Enter the AI Universe: discover the right AI agent for your problem, free options first.
 
-Futuristic holographic portfolio for **CHAND**, Web Developer & Designer from **Rahim Yar Khan, Punjab, Pakistan**, designed and built by CHAND himself.
+**Live site:** https://cc7279950-alt.github.io/CHAND-AI-AGENT-UNIVERSE/
 
-Meri apni website ab mere apne naam par live hai. Is mein mera asal kaam hai: CHAND'S AI AGENT UNIVERSE, TYPEVERSE typing game, GTTI-LMS demo, CHAND MOTORS aur meri Wolf wali portfolio ke links bhi andar hain. Khol kar dekho aur batao design kaisa laga. Koi mistake ya suggestion ho to comment karo, aap ki raaye mere liye boht qeemti hai.
-
-**Live site:** https://chand.is-a.dev
-
-**Demo PINs** — is site par koi PIN nahi hai, link kholte hi seedha portfolio khul jata hai. Koi login, koi rukawat nahi.
-
-One holographic digital universe with 14 projects, an EAGLE brand mark, my photo in the hero orb, pricing, FAQ and a WhatsApp contact button.
+**Demo PINs** — is site par koi PIN nahi hai, link kholte hi seedha AI Universe khul jata hai. Koi login, koi rukawat nahi.
 
 ## Features
 
-- **Hero** — "WELCOME TO MY DIGITAL UNIVERSE", hero text and holographic orb face to face, my photo inside the orb with cyan/violet rings and floating cards
-- **Work** — 14 projects with filters, CHAND'S AI AGENT UNIVERSE and TYPEVERSE featured first, both live with open/play buttons and case studies; 12 concept projects carry a clear CONCEPT label and CONCEPT GOAL metrics
-- **About and Skills** — honest experience: Web Developer & Designer + Office Management, Intermediate education
-- **Results and Services** — honest numbers only: 16 months web development, 2 years office management, 2 live projects (AI Agent Universe + TYPEVERSE), 28.4 WPM best, reply within 24 hours; plus services, process and "Working With Me" promises instead of testimonials
-- **Pricing** — three packages; clicking a package preselects it and its budget in the contact form, which can send on WhatsApp or email
-- **FAQ and Contact** — email, WhatsApp form and a floating WhatsApp button
-- EAGLE logo and favicon, share preview image, Urdu + English friendly, mobile responsive, no sideways scroll
+- **Hero** — "ENTER THE AI UNIVERSE", autoplaying holographic AI brain/core (bina click ke chalta hai), search aur live stats: 40 agents, 38 Free / Freemium, 12 categories, 9 prompt tools
+- **AI Agent Directory** — 40 asal AI agents, 12 categories (Chat, Research, Coding, Website, Design, Image, Video, Audio, Writing, Automation, Education, Productivity), har card par problem, solution, best use, limitations, free alternative aur official website ka link
+- **Filters, search aur compare** — category + Free/Freemium/Paid filter, search, sort, aur 3 agents tak side-by-side compare
+- **AI Problem Solver** — apni problem likhein, free options pehle rank hote hain
+- **ChatGPT Prompt Studio** — 9 prompt tools, Generate aur Copy ke saath, phir seedha ChatGPT kholein
+- **Muse AI section** — Muse ke baare mein asal tafseel, honest limitations ke saath
+- **Free AI Discovery Lab** — 12 categories mein 38 free / freemium agents, ek jagah
+- **About CHAND** — honest experience: 16 months Web Development, 2 years Office Management, Education: Intermediate, Rahim Yar Khan; asal contact links (portfolio, WhatsApp, email, GitHub, LinkedIn, Behance)
+- Apna cyan AI-core logo aur favicon, share preview image, mobile responsive
 
-## Live projects
+## Pricing ke baare mein honest note
 
-- CHAND'S AI AGENT UNIVERSE, 40 real AI agents: https://cc7279950-alt.github.io/CHAND-AI-AGENT-UNIVERSE/
-- TYPEVERSE, futuristic typing game: https://cc7279950-alt.github.io/Typeverse/
-- GTTI-LMS demo, institute management system: https://cc7279950-alt.github.io/GTTI-LMS-/
-- CHAND MOTORS, motorcycle catalog: https://cc7279950-alt.github.io/CHAND-CHAND/
-- Portfolio3, Wolf side: https://cc7279950-alt.github.io/Portfolio3/
+Is site par koi price nahi likhi gayi. Har agent par **Free / Freemium / Paid / Check Site** ka label hai, kyun ke AI tools ki pricing aur free limits badalti rehti hain. Koi bhi plan lene se pehle **hamesha official website par current price aur free limit confirm karein**.
 
 ## How to run
 
-The complete site is one self-contained HTML file with all images embedded:
+The complete site is one self-contained HTML file with its assets embedded:
 
-1. Open `index.html` in any modern browser, or visit the live site above
-2. Upload `index.html` together with `og-cover.jpg` to GitHub Pages to deploy
+1. Open `index.html` in any modern browser
+2. Upload `index.html` together with `og-cover.jpg` and this `README.md` to GitHub Pages to deploy
 
-No build step, no separate assets folder. The `og-cover.jpg` file must sit next to `index.html` so Facebook and WhatsApp can show the share preview.
+No build step, no separate assets folder. The `og-cover.jpg` file must sit next to `index.html` (repo ki root mein, `assets/` folder mein nahi) so Facebook and WhatsApp can show the share preview. Share preview (`og:image`) ka absolute address pehle se laga hai: `https://cc7279950-alt.github.io/CHAND-AI-AGENT-UNIVERSE/og-cover.jpg`, taake WhatsApp/Facebook par link share karte waqt preview saaf aaye.
 
 ## Honest limits
 
-- Concept projects are labelled CONCEPT; their metrics are concept goals, not client results
-- Contact form opens email/WhatsApp, there is no server/database behind it yet
-- Instagram and Dribbble profile links are not added yet, only real links are shown
+- Pricing aur free limits badalti rehti hain, official site par confirm karein (oopar wala note dekhein)
+- Ye ek discovery/guide site hai, is ke peeche koi server/database nahi hai; har agent apni official website par khulta hai
 
 ## Aap ki raaye chahiye / Your feedback
 
-Design kaisa laga? Koi mistake nazar aayi? Ya is ko aur behtar karne ke liye aap ka koi suggestion hai?
+Design kaisa laga? Cyan AI core sahi lag raha hai? Koi mistake nazar aayi? Ya is ko aur behtar karne ke liye aap ka koi suggestion hai?
 
 Aap ki raaye mere liye boht qeemti hai. Please apna feedback, mistake ya suggestion yahan share karein:
 
@@ -61,7 +52,7 @@ Har suggestion par ghoor kiya jayega aur site ko aur behtar banaya jayega. Shukr
 
 ## Author
 
-**CHAND** — Web Developer & Designer, Rahim Yar Khan, Pakistan
+**CHAND** — Web Developer & Web Designer, Rahim Yar Khan, Pakistan
 
 - Portfolio: https://chand.is-a.dev
 - GitHub: https://github.com/cc7279950-alt
